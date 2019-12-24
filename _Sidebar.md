@@ -1,7 +1,7 @@
 - [新手指导](https://github.com/firekylin/firekylin/wiki)
     - [安装](https://github.com/firekylin/firekylin/wiki/安装)
         - [仓库版安装](https://github.com/firekylin/firekylin/wiki/仓库版安装)
-        - [Docker 安装](https://xlange.com/post/first-post.html)
+        - [Docker 安装](https://github.com/firekylin/firekylin/wiki/Docker-安装)
     - [迁移](https://github.com/firekylin/firekylin/wiki/导入)
         - [WordPress](https://github.com/firekylin/firekylin/wiki/导入#wordpress)
         - [Hexo](https://github.com/firekylin/firekylin/wiki/导入#hexo)
